@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3 uid="uid://bsvce4qn12jub"]
+
+[ext_resource type="Texture2D" uid="uid://bwpu3lti6id34" path="res://myassets/player1.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://bdy6r04u8blt0" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Script" uid="uid://dbnihm258yebw" path="res://dash_manager.gd" id="3_i3pqv"]
+[ext_resource type="Script" uid="uid://fpq0nxhgyvkv" path="res://possession_manager.gd" id="4_hqtel"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
+size = Vector2(63.25, 63.25)
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_onrkg")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(4.7683716e-07, 2.2737368e-13)
+rotation = 0.0005701444
+scale = Vector2(2.2916596, 2.2916596)
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_onrkg")
+
+[node name="DashManager" type="Node2D" parent="."]
+script = ExtResource("3_i3pqv")
+
+[node name="PossessionManager" type="Node2D" parent="."]
+script = ExtResource("4_hqtel")

@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://c20rvdpwpcdwh"]
+
+[ext_resource type="PackedScene" uid="uid://bsvce4qn12jub" path="res://player.tscn" id="1_gojnm"]
+[ext_resource type="PackedScene" uid="uid://djv4iyuydhd1g" path="res://pin.tscn" id="2_1c2mv"]
+[ext_resource type="PackedScene" path="res://ui/HUD.tscn" id="3_f7g2b"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Pin2" parent="." instance=ExtResource("2_1c2mv")]
+position = Vector2(896, 184)
+
+[node name="Pin3" parent="." instance=ExtResource("2_1c2mv")]
+position = Vector2(520, 328)
+
+[node name="Pin4" parent="." instance=ExtResource("2_1c2mv")]
+position = Vector2(744, 712)
+
+[node name="Pin" parent="." instance=ExtResource("2_1c2mv")]
+position = Vector2(1152, 512)
+
+[node name="Player" parent="." instance=ExtResource("1_gojnm")]
+position = Vector2(840, 456)
+
+[node name="HUD" parent="." instance=ExtResource("3_f7g2b")]
